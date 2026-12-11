@@ -1,0 +1,47 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "type": "string",
+      "enum": [
+        "answer",
+        "search",
+        "save",
+        "move",
+        "document"
+      ]
+    },
+    "text": {
+      "type": "string"
+    },
+    "query": {
+      "type": "string"
+    },
+    "place": {
+      "type": "string"
+    },
+    "id": {
+      "type": "string"
+    },
+    "stage": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "body": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "type",
+    "text",
+    "query",
+    "place",
+    "id",
+    "stage",
+    "title",
+    "body"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "tnet-jobs-finder",
+  "name": "TNet Jobs Finder",
+  "version": "1.0.0",
+  "channel": "stable",
+  "help": "https://www.transformaiton.net/tools",
+  "website": "https://www.transformaiton.net",
+  "upstream": "career-ops-hq/career-ops",
+  "revision": "645419a8197f4961f185ca57ad747fda2632c108",
+  "repo": "transformaiton-ai/tnet-jobs-finder"
+}

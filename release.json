@@ -1,0 +1,227 @@
+{
+  "id": "tnet-jobs-finder",
+  "version": "1.0.0",
+  "format": 1,
+  "files": [
+    {
+      "path": "action.schema.json",
+      "bytes": 662,
+      "sha256": "b474b4f8201a0399783f81004bc3a0ba8b62ec31bc73b15172c54fafb323bcde"
+    },
+    {
+      "path": "assistant.mjs",
+      "bytes": 8033,
+      "sha256": "ed82b3cd2d3068e2d0f6f074a897d26e9bfabbb561fe03df245b68d89caadab2"
+    },
+    {
+      "path": "boards.json",
+      "bytes": 3446,
+      "sha256": "0da900370f2453bd9fc3a336eb0dcec9aa9c9787f13e65118013e12ebf217b62"
+    },
+    {
+      "path": "bridge.mjs",
+      "bytes": 2007,
+      "sha256": "8a370857a59caf76fcf5a927b73ac51f3b50bea4e5cbe868edfa9d671306e46f"
+    },
+    {
+      "path": "import.mjs",
+      "bytes": 1315,
+      "sha256": "434997751870989429ced7e0afd44faff6f92581fb0bd65f69c9db0b355de823"
+    },
+    {
+      "path": "model.mjs",
+      "bytes": 8343,
+      "sha256": "334a4070a6ea497eb58ac600d48aaa4280da9692d286ffbb6f2989d09bb5eed1"
+    },
+    {
+      "path": "native.mjs",
+      "bytes": 4908,
+      "sha256": "ab8b6a58c9fd00e000884f4cd0b26041cb8d0bf865585aaa56c1bbecbd3e893b"
+    },
+    {
+      "path": "package.json",
+      "bytes": 384,
+      "sha256": "751867d0ae2e5dee3fa921aff86affaadab61213c46bb4e8da769d5eee663ca3"
+    },
+    {
+      "path": "posting.mjs",
+      "bytes": 1826,
+      "sha256": "0af7c5136d94a4e35d13bbb46c7e52663a3da8afc3091f1d000b1330e49c03a9"
+    },
+    {
+      "path": "public/app.js",
+      "bytes": 27667,
+      "sha256": "f96a76a87fc86cb8bacd79595b686449f1448b6c251a7cd223bbf0ac0a13a5ab"
+    },
+    {
+      "path": "public/assets/PDFjs-LICENSE.txt",
+      "bytes": 10174,
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+    },
+    {
+      "path": "public/assets/alo-scout.webp",
+      "bytes": 58366,
+      "sha256": "6976782327359631cf062f34e707cd7345be52a2d94b429c391807723a881c02"
+    },
+    {
+      "path": "public/assets/brand.png",
+      "bytes": 18167,
+      "sha256": "fc9fa7f7c54b77afd8e95eefb3716278842cff70d18a0485579118fa2dfb7ba6"
+    },
+    {
+      "path": "public/assets/bricolage-grotesque-LICENSE.txt",
+      "bytes": 4401,
+      "sha256": "923f4ddf0fd39f9b7794ab0df7332f3d95dc43e8ad7ec2289d6d9e8491177f51"
+    },
+    {
+      "path": "public/assets/bricolage-grotesque-latin-wght-normal.woff2",
+      "bytes": 41344,
+      "sha256": "a97804dc9fbe5fc972a08018c5eda4dab7ef2346f64c57e61419d05e6de4ea1c"
+    },
+    {
+      "path": "public/assets/dm-sans-LICENSE.txt",
+      "bytes": 4502,
+      "sha256": "6fbd040a29c2037a765dfb9f2561e9965b5c95c6dcb5dce516089d63d5f17af7"
+    },
+    {
+      "path": "public/assets/dm-sans-latin-wght-normal.woff2",
+      "bytes": 36932,
+      "sha256": "9fea608a947e67020c33cad9a6fe3d60c54119dfb8cff87768a8117a15ed7543"
+    },
+    {
+      "path": "public/assets/icon.ico",
+      "bytes": 36944,
+      "sha256": "e84da3cb6e13b723a3dd290faf343e3cc24c3b90f525cfc88070651ebb7d7c00"
+    },
+    {
+      "path": "public/assets/mascot-01-hello.png",
+      "bytes": 192513,
+      "sha256": "a145137a47b11d45ce5e5e96faf5176de6757b10b637852ba32ee6af50c39bf2"
+    },
+    {
+      "path": "public/assets/mascot-03-celebrate.png",
+      "bytes": 238259,
+      "sha256": "1fe995db22f4c3dd1a131c57251dd69505324c1e48e7cc8610995d756314f91e"
+    },
+    {
+      "path": "public/assets/mascot-08-thinking.png",
+      "bytes": 154254,
+      "sha256": "94f9698fcf6307fab9e91fde7e286bb134416edd886a17885545bddebe02bd11"
+    },
+    {
+      "path": "public/assets/mascot-17-sleeping.png",
+      "bytes": 174150,
+      "sha256": "7cb796ca724411f0269400d4a241044a5305024c81cb638976fd7fe952a3e22e"
+    },
+    {
+      "path": "public/assets/mascot-19-jetpack-flying.png",
+      "bytes": 203327,
+      "sha256": "bdac704c3ef1506e49127b32b1520e74dcacf099297badc5f36996275f195a9b"
+    },
+    {
+      "path": "public/assets/pdf.min.mjs",
+      "bytes": 430304,
+      "sha256": "2221020ea508479dcc1221f36f2731656339230097c69ba1f78802832c0ad685"
+    },
+    {
+      "path": "public/assets/pdf.worker.min.mjs",
+      "bytes": 1244253,
+      "sha256": "51a2fd1ea47f1a9b0814e65e0c336c739c54957795ee774e8f93cb81e8028dd1"
+    },
+    {
+      "path": "public/icons.js",
+      "bytes": 2314,
+      "sha256": "6b50079dd6d95be47d81f8e9843ec3b8fc4257114ba71c3ce9a0f610e3fdd2be"
+    },
+    {
+      "path": "public/index.html",
+      "bytes": 2335,
+      "sha256": "5cf88f1765623707c1a83439551388113731f89d2014a79dc78afeacb4b199f1"
+    },
+    {
+      "path": "public/resume.js",
+      "bytes": 1262,
+      "sha256": "9441633aceb1457522e34e1c4b883eaa350acf60bdd10ef7b1c4245e012c54ff"
+    },
+    {
+      "path": "public/style.css",
+      "bytes": 16076,
+      "sha256": "61d07271a7b90c3cf5179054733ac93c02a9289fc1005e5a41d786978ef3f7d4"
+    },
+    {
+      "path": "scripts/native.ps1",
+      "bytes": 430,
+      "sha256": "d609e51794e116e44203cea66e073f54c8690edc64f0eda82f20c5aaff7dd3fe"
+    },
+    {
+      "path": "server.mjs",
+      "bytes": 13606,
+      "sha256": "04831c136d20b41db28eeb74b8695e999b2d23bd75ea4991f3323d6ddf8e30eb"
+    },
+    {
+      "path": "tnet.json",
+      "bytes": 362,
+      "sha256": "46c2eac9b80f1beb8ab047bb18675a9a46cc1cad3d833d12aea51e6b142edf5c"
+    },
+    {
+      "path": "updater.mjs",
+      "bytes": 5976,
+      "sha256": "f3ae5665f195dbc1a894def4e0a845dc4057b4e1a3f37c309dc726d03a5bf4a1"
+    },
+    {
+      "path": "workflows/LICENSE",
+      "bytes": 1090,
+      "sha256": "51989d2589b2aa87ca6cbb253391bcb476a21cbafdc71eea4410548538510870"
+    },
+    {
+      "path": "workflows/ats.md",
+      "bytes": 14460,
+      "sha256": "e78a54a9b50e0653d573bc679febf206a130c1cac3338c05e6a06f1aad5aed2c"
+    },
+    {
+      "path": "workflows/cover.md",
+      "bytes": 19112,
+      "sha256": "beeabd9d70f7dffd63df36fd24b9de1070d3666fe37e64c19bf10689efbbb5ee"
+    },
+    {
+      "path": "workflows/email.md",
+      "bytes": 22782,
+      "sha256": "8066a9c31ca80aa9789e4c606578534ba5cbe792873359148624e3abf3cd5cd1"
+    },
+    {
+      "path": "workflows/followup.md",
+      "bytes": 15128,
+      "sha256": "e0850d9cd202ce66d6a22a1d57cac1d377774983830b774328b4729cdbea929d"
+    },
+    {
+      "path": "workflows/interview-prep.md",
+      "bytes": 32215,
+      "sha256": "4316d98055e5bbfbdb036f7c1e687c9fb18b15dbad4d66444181e0d3c3d44feb"
+    },
+    {
+      "path": "workflows/oferta.md",
+      "bytes": 98466,
+      "sha256": "efd89a2d4444a6b6a2eba4fb3c8048b7763d6bdbd87e8f8e8851ed0676e5aad6"
+    },
+    {
+      "path": "workflows/offer-prep.md",
+      "bytes": 42879,
+      "sha256": "91da3fa425d3f44ed8b4947ceaafd2679ee84d9f35bfdfd6133f218caa137863"
+    },
+    {
+      "path": "workflows/text.md",
+      "bytes": 6956,
+      "sha256": "7c7e44e4163afad726a999870bc73535573965f9350b1cba0e66ebc515a8d171"
+    },
+    {
+      "path": "workflows/triage.md",
+      "bytes": 7877,
+      "sha256": "f0b57e202c9d16ee15efe38aeafba150dc10e936683cc5a6574b01e1c2ecce9c"
+    },
+    {
+      "path": "THIRD-PARTY.md",
+      "bytes": 681,
+      "sha256": "3e3e5fa22a8e193f8ef2c6760c123b2b50a7e0448c899a84009e6f0c4baf01c5"
+    }
+  ]
+}

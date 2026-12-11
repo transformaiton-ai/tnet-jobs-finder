@@ -1,0 +1,192 @@
+[
+  {
+    "name": "Anthropic",
+    "provider": "Greenhouse",
+    "slug": "anthropic"
+  },
+  {
+    "name": "OpenAI",
+    "provider": "Ashby",
+    "slug": "openai"
+  },
+  {
+    "name": "PolyAI",
+    "provider": "Greenhouse",
+    "slug": "polyai"
+  },
+  {
+    "name": "Intercom",
+    "provider": "Greenhouse",
+    "slug": "intercom"
+  },
+  {
+    "name": "Hume AI",
+    "provider": "Greenhouse",
+    "slug": "humeai"
+  },
+  {
+    "name": "Airtable",
+    "provider": "Greenhouse",
+    "slug": "airtable"
+  },
+  {
+    "name": "Vercel",
+    "provider": "Greenhouse",
+    "slug": "vercel"
+  },
+  {
+    "name": "Arize AI",
+    "provider": "Greenhouse",
+    "slug": "arizeai"
+  },
+  {
+    "name": "Weights & Biases (CoreWeave)",
+    "provider": "Greenhouse",
+    "slug": "coreweave"
+  },
+  {
+    "name": "Glean",
+    "provider": "Greenhouse",
+    "slug": "gleanwork"
+  },
+  {
+    "name": "Ada",
+    "provider": "Greenhouse",
+    "slug": "ada18"
+  },
+  {
+    "name": "Talkdesk",
+    "provider": "Greenhouse",
+    "slug": "talkdesk2"
+  },
+  {
+    "name": "Twilio",
+    "provider": "Greenhouse",
+    "slug": "twilio"
+  },
+  {
+    "name": "Dialpad",
+    "provider": "Greenhouse",
+    "slug": "dialpad"
+  },
+  {
+    "name": "Gong",
+    "provider": "Greenhouse",
+    "slug": "gongio"
+  },
+  {
+    "name": "Speechmatics",
+    "provider": "Greenhouse",
+    "slug": "speechmatics"
+  },
+  {
+    "name": "Make.com (Celonis)",
+    "provider": "Greenhouse",
+    "slug": "make"
+  },
+  {
+    "name": "Boomi",
+    "provider": "Greenhouse",
+    "slug": "boomilp"
+  },
+  {
+    "name": "Later",
+    "provider": "Greenhouse",
+    "slug": "later"
+  },
+  {
+    "name": "Safari AI",
+    "provider": "Greenhouse",
+    "slug": "safariai"
+  },
+  {
+    "name": "Hootsuite",
+    "provider": "Greenhouse",
+    "slug": "hootsuite"
+  },
+  {
+    "name": "Helsing",
+    "provider": "Greenhouse",
+    "slug": "helsing"
+  },
+  {
+    "name": "Celonis",
+    "provider": "Greenhouse",
+    "slug": "celonis"
+  },
+  {
+    "name": "Contentful",
+    "provider": "Greenhouse",
+    "slug": "contentful"
+  },
+  {
+    "name": "HelloFresh",
+    "provider": "Greenhouse",
+    "slug": "hellofresh"
+  },
+  {
+    "name": "N26",
+    "provider": "Greenhouse",
+    "slug": "n26"
+  },
+  {
+    "name": "Trade Republic",
+    "provider": "Greenhouse",
+    "slug": "traderepublicbank"
+  },
+  {
+    "name": "SumUp",
+    "provider": "Greenhouse",
+    "slug": "sumup"
+  },
+  {
+    "name": "Scandit",
+    "provider": "Greenhouse",
+    "slug": "scandit"
+  },
+  {
+    "name": "Isomorphic Labs",
+    "provider": "Greenhouse",
+    "slug": "isomorphiclabs"
+  },
+  {
+    "name": "PhysicsX",
+    "provider": "Greenhouse",
+    "slug": "physicsx"
+  },
+  {
+    "name": "Stability AI",
+    "provider": "Greenhouse",
+    "slug": "stabilityai"
+  },
+  {
+    "name": "Amplemarket",
+    "provider": "Greenhouse",
+    "slug": "amplemarket"
+  },
+  {
+    "name": "PlanetScale",
+    "provider": "Greenhouse",
+    "slug": "planetscale"
+  },
+  {
+    "name": "Spotify",
+    "provider": "Lever",
+    "slug": "spotify"
+  },
+  {
+    "name": "Plaid",
+    "provider": "Lever",
+    "slug": "plaid"
+  },
+  {
+    "name": "Linear",
+    "provider": "Ashby",
+    "slug": "linear"
+  },
+  {
+    "name": "Notion",
+    "provider": "Ashby",
+    "slug": "notion"
+  }
+]
